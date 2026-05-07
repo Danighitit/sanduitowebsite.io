@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>|
+  <body>
+
+<?php $ip_usuario = $_SERVER['REMOTE_ADDR']; ?>
+<p>Tu IP es: <?php echo $ip_usuario; ?></p>
+
+</style>
+ <p> <center>hola esta es mi pagina web </p>
+  <p><a href=https://www.youtube.com/@Manzanadepai>  <img src="miku-hatsune.gif"> </p> </a>
+
+
+<script>
+  fetch('https://ipify.org')
+    .then(response => response.json())
+    .then(data => console.log("User IP:", data.ip));
+</script>
+
+
+  </body>
+</html>
